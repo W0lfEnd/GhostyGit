@@ -1,7 +1,10 @@
 <div align="center">
   <img src="assets/icons/wispgit-ghost.svg" alt="" width="84" height="84">
   <h1>GhostyGit</h1>
-  <p><strong>A lightweight Windows Git client. An independent rewrite of <a href="https://github.com/DetachHead/rebased">Rebased</a> in Rust and GPUI.</strong></p>
+  <p><strong>A small Git client for Windows, optimized for fast startup and low RAM usage.</strong></p>
+  <p>An independent rewrite of <a href="https://github.com/DetachHead/rebased">Rebased</a> in Rust and GPUI.</p>
+  <p><strong>8.6 MiB download</strong> · <strong>30.2 MiB private RAM</strong> · <strong>1.56 s to open the log</strong><br>
+  <a href="#performance">Windows x64 release and benchmark on a 100,000-commit repository</a></p>
   <p>
     <a href="https://github.com/W0lfEnd/GhostyGit/releases/download/v0.1.0/GhostyGit-v0.1.0-windows-x64.zip"><img alt="Download GhostyGit 0.1.0 for Windows x64" src="https://img.shields.io/badge/Download_Windows_x64-v0.1.0-167D87?style=for-the-badge"></a>
   </p>
@@ -27,7 +30,7 @@ The numbers are medians from three launches per client and repository on one Win
 
 [Read the method and per-run results](docs/benchmarks/README.md) · [Download raw samples](docs/benchmarks/samples.csv) · [Run the benchmark](scripts/measure-clients.ps1)
 
-### How GhostyGit handles long histories
+### How GhostyGit keeps memory usage low
 
 The log loads commits in pages. Its [in-memory cache](src/history.rs) holds up to eight pages with a 4 MiB target, and can keep one larger page on its own. Older pages move to temporary storage. [Graph sorting](src/log_order.rs) can reuse a memory-mapped index across filters. The cache budget covers history pages only. Sorting a full graph still needs temporary memory proportional to its size.
 
