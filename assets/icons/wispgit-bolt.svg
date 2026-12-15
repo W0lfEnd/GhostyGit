@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">WispGit — Bolt</title>
+  <defs>
+    <linearGradient id="amber" x1="16" y1="11" x2="49" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFDB83"/>
+      <stop offset="1" stop-color="#FF8C55"/>
+    </linearGradient>
+  </defs>
+  <rect x="11" y="11" width="42" height="42" rx="8" transform="rotate(45 32 32)" fill="url(#amber)"/>
+  <path d="M14 34H23M41 29H50" fill="none" stroke="#4A2531" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M36 13L19 34H29L26 51L45 29H34Z" fill="#4A2531" stroke="#4A2531" stroke-width="1.5" stroke-linejoin="round"/>
+  <g fill="#FFC16F" stroke="#4A2531" stroke-width="2">
+    <circle cx="14" cy="34" r="2.7"/>
+    <circle cx="50" cy="29" r="2.7"/>
+  </g>
+</svg>

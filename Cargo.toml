@@ -1,0 +1,60 @@
+[package]
+name = "ghostygit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[features]
+default = ["ui"]
+ui = ["dep:gpui", "dep:unicode-segmentation", "dep:log", "dep:raw-window-handle", "dep:windows-sys", "dep:chrono", "dep:pulldown-cmark", "dep:image", "dep:png", "dep:resvg"]
+ui-tests = ["ui", "gpui/test-support"]
+native-tests = ["ui"]
+
+[dependencies]
+gpui = { version = "=0.2.2", default-features = false, features = ["windows-manifest"], optional = true }
+unicode-segmentation = { version = "1.12", optional = true }
+async-channel = "2.5"
+memmap2 = "=0.9.12"
+bytemuck = "=1.25.2"
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = { version = "1", default-features = false, features = ["std", "unicode", "perf"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"], optional = true }
+process-wrap = { version = "=10.0.1", default-features = false, features = ["std", "creation-flags", "job-object", "process-group"] }
+log = { version = "0.4", optional = true }
+raw-window-handle = { version = "0.6", optional = true }
+pulldown-cmark = { version = "=0.13.0", default-features = false, optional = true }
+image = { version = "=0.25.10", default-features = false, optional = true }
+png = { version = "=0.18.1", optional = true }
+resvg = { version = "=0.45.1", default-features = false, optional = true }
+notify = { version = "=8.2.0", default-features = false, features = ["macos_fsevent"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.62.2", default-features = false, features = ["Win32_System_Threading", "Win32_System_IO", "Win32_System_Diagnostics_ProcessSnapshotting", "Win32_System_Diagnostics_Debug", "Win32_System_Kernel"] }
+windows-sys = { version = "0.61", optional = true, features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell"] }
+
+[build-dependencies]
+embed-resource = "=3.0.12"
+
+[lib]
+name = "rustgit_client"
+
+[[bin]]
+name = "ghostygit"
+path = "src/main.rs"
+required-features = ["ui"]
+
+[[test]]
+name = "process_cancellation"
+path = "tests/process_cancellation.rs"
+harness = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+[profile.dev]
+debug = 1

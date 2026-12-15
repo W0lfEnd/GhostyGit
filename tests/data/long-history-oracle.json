@@ -1,0 +1,120 @@
+{
+  "long-typing": {
+    "initial": "",
+    "commands": [
+      "X:30000"
+    ],
+    "states": {
+      "after": {
+        "sha256": "8a6d5f7b1061fefacb7509d5bf23a3227c8a3a6ecfe51dc9f666772c99b75b98",
+        "bytes": 30000,
+        "caret": 30000,
+        "start": 30000,
+        "end": 30000
+      },
+      "undo1": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "sha256": "8a6d5f7b1061fefacb7509d5bf23a3227c8a3a6ecfe51dc9f666772c99b75b98",
+        "bytes": 30000,
+        "caret": 30000,
+        "start": 30000,
+        "end": 30000
+      }
+    }
+  },
+  "long-backspace": {
+    "initial": "X:30000",
+    "commands": [
+      "N:EditorBackSpace:30000"
+    ],
+    "states": {
+      "after": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo1": {
+        "sha256": "8a6d5f7b1061fefacb7509d5bf23a3227c8a3a6ecfe51dc9f666772c99b75b98",
+        "bytes": 30000,
+        "caret": 30000,
+        "start": 30000,
+        "end": 30000
+      },
+      "redo1": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    }
+  },
+  "long-delete": {
+    "initial": "X:30000",
+    "commands": [
+      "S:0,0",
+      "N:EditorDelete:30000"
+    ],
+    "states": {
+      "after": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo1": {
+        "sha256": "8a6d5f7b1061fefacb7509d5bf23a3227c8a3a6ecfe51dc9f666772c99b75b98",
+        "bytes": 30000,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    }
+  },
+  "long-mixed-delete": {
+    "initial": "X:30000",
+    "commands": [
+      "S:15000,15000",
+      "N:DeletePair:15000"
+    ],
+    "states": {
+      "after": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo1": {
+        "sha256": "8a6d5f7b1061fefacb7509d5bf23a3227c8a3a6ecfe51dc9f666772c99b75b98",
+        "bytes": 30000,
+        "caret": 15000,
+        "start": 15000,
+        "end": 15000
+      },
+      "redo1": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    }
+  }
+}

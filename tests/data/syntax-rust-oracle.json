@@ -1,0 +1,6413 @@
+{
+  "basics": {
+    "source": "pub fn main() {\n    let mut count: u32 = 42;\n    println!(\"hello {}\", count);\n}\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 20,
+        "end": 23,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust storage.modifier.mut.rust"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 35,
+        "end": 38,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 41,
+        "end": 43,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust meta.interpolation.rust punctuation.definition.interpolation.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust meta.interpolation.rust punctuation.definition.interpolation.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 79,
+        "end": 80,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "comments": {
+    "source": "// line comment\n/// docs `code`\n//! inner documentation\n/* outer /* inner */ still outer */ let x = 1;\n/** docs */ /*! inner */\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 2,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 2,
+        "end": 15,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 19,
+        "end": 31,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 34,
+        "end": 55,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 56,
+        "end": 58,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust comment.block.rust"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust comment.block.rust"
+      },
+      {
+        "start": 76,
+        "end": 91,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 97,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 101,
+        "end": 102,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 102,
+        "end": 103,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 103,
+        "end": 106,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.documentation.rust"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.documentation.rust"
+      },
+      {
+        "start": 114,
+        "end": 115,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 115,
+        "end": 117,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 127,
+        "end": 128,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "raw_strings": {
+    "source": "let a = r###\"raw \"# text\nsecond line\"###;\nlet b = br#\"bytes\"#; let c = cr\"c string\";\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust string.quoted.byte.raw.rust"
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.raw.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 13,
+        "end": 25,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.raw.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 41,
+        "end": 42,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust string.quoted.byte.raw.rust"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.raw.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.raw.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 63,
+        "end": 66,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 71,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 74,
+        "end": 82,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 84,
+        "end": 85,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "escapes": {
+    "source": "let s = \"quote\\\" newline\\n hex\\x41 unicode\\u{1f600} invalid\\q\";\nlet c = '\\n'; let b = b'\\x41'; let t = b\"hi\\x7f\";\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust"
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 42,
+        "end": 43,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.unicode.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.unicode.rust constant.character.escape.unicode.punctuation.rust"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.unicode.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.unicode.rust constant.character.escape.unicode.punctuation.rust"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 64,
+        "end": 67,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.single.char.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.single.char.rust constant.character.escape.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 84,
+        "end": 85,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust string.quoted.byte.raw.rust"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.single.char.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 89,
+        "end": 92,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.single.char.rust constant.character.escape.rust constant.character.escape.bit.rust"
+      },
+      {
+        "start": 92,
+        "end": 93,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 93,
+        "end": 94,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 95,
+        "end": 98,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 101,
+        "end": 102,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 102,
+        "end": 103,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust string.quoted.byte.raw.rust"
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 105,
+        "end": 107,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 107,
+        "end": 108,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+      },
+      {
+        "start": 108,
+        "end": 111,
+        "foreground": 13602413,
+        "font": 2,
+        "scope": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+      },
+      {
+        "start": 111,
+        "end": 112,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 112,
+        "end": 113,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 113,
+        "end": 114,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "numbers": {
+    "source": "let a = 0xff_u8 + 0b1010 + 0o77 + 1_000usize;\nlet b = 1.2e-3f64; let c = 42.; let d = 1..=10;\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 13,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.hex.rust"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.hex.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.bin.rust"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.oct.rust"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 46,
+        "end": 49,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust punctuation.separator.dot.decimal.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust keyword.operator.exponent.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust keyword.operator.exponent.sign.rust"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust constant.numeric.decimal.exponent.mantissa.rust"
+      },
+      {
+        "start": 60,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 65,
+        "end": 68,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 73,
+        "end": 75,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.access.dot.rust"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 84,
+        "end": 85,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 87,
+        "end": 90,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.range.rust"
+      },
+      {
+        "start": 90,
+        "end": 92,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 92,
+        "end": 93,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 93,
+        "end": 94,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "items": {
+    "source": "#[derive(Debug, Clone)]\npub(crate) struct Point<T: Copy> { pub x: T, y: T }\nimpl<T: Copy> Point<T> {\n    pub const fn new(x: T) -> Self { Self { x, y: x } }\n}\nenum Color { Red, Rgb(u8, u8, u8) }\ntrait Draw { fn draw(&self); }\ntype Alias = Option<String>;\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 1,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.definition.attribute.rust"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.attribute.rust"
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust entity.name.type.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.comma.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust"
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust entity.name.type.rust"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.attribute.rust"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.crate.rust"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.declaration.struct.rust storage.type.rust"
+      },
+      {
+        "start": 41,
+        "end": 42,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.struct.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 59,
+        "end": 62,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 89,
+        "end": 90,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 97,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 105,
+        "end": 108,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 108,
+        "end": 109,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust storage.modifier.rust"
+      },
+      {
+        "start": 114,
+        "end": 115,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 115,
+        "end": 117,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 117,
+        "end": 118,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 118,
+        "end": 121,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 121,
+        "end": 122,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 122,
+        "end": 123,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.other.rust"
+      },
+      {
+        "start": 123,
+        "end": 124,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 124,
+        "end": 125,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 125,
+        "end": 126,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.rust"
+      },
+      {
+        "start": 126,
+        "end": 127,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 127,
+        "end": 128,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 128,
+        "end": 130,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.arrow.skinny.rust"
+      },
+      {
+        "start": 130,
+        "end": 131,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 131,
+        "end": 135,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.language.self.rust"
+      },
+      {
+        "start": 135,
+        "end": 136,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 136,
+        "end": 137,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 137,
+        "end": 138,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 138,
+        "end": 142,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.language.self.rust"
+      },
+      {
+        "start": 142,
+        "end": 143,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 143,
+        "end": 144,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 144,
+        "end": 145,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 145,
+        "end": 146,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 146,
+        "end": 147,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 147,
+        "end": 148,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 148,
+        "end": 149,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 149,
+        "end": 150,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 150,
+        "end": 151,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 151,
+        "end": 152,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 152,
+        "end": 153,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 153,
+        "end": 154,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 154,
+        "end": 155,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 155,
+        "end": 156,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 156,
+        "end": 157,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 157,
+        "end": 158,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 158,
+        "end": 159,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 159,
+        "end": 163,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.declaration.enum.rust storage.type.rust"
+      },
+      {
+        "start": 163,
+        "end": 164,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.enum.rust"
+      },
+      {
+        "start": 169,
+        "end": 170,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 170,
+        "end": 171,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 171,
+        "end": 172,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 172,
+        "end": 175,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 175,
+        "end": 176,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 176,
+        "end": 177,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 177,
+        "end": 180,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.function.rust"
+      },
+      {
+        "start": 180,
+        "end": 181,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 181,
+        "end": 183,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 183,
+        "end": 184,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.comma.rust"
+      },
+      {
+        "start": 184,
+        "end": 185,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust"
+      },
+      {
+        "start": 185,
+        "end": 187,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 187,
+        "end": 188,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.comma.rust"
+      },
+      {
+        "start": 188,
+        "end": 189,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust"
+      },
+      {
+        "start": 189,
+        "end": 191,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 191,
+        "end": 192,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 192,
+        "end": 193,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 193,
+        "end": 194,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 194,
+        "end": 195,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 195,
+        "end": 200,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.declaration.trait.rust storage.type.rust"
+      },
+      {
+        "start": 200,
+        "end": 201,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.trait.rust"
+      },
+      {
+        "start": 205,
+        "end": 206,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 206,
+        "end": 207,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 207,
+        "end": 208,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 208,
+        "end": 210,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 210,
+        "end": 211,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 211,
+        "end": 215,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 215,
+        "end": 216,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 216,
+        "end": 217,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 217,
+        "end": 221,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.language.self.rust"
+      },
+      {
+        "start": 221,
+        "end": 222,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 222,
+        "end": 223,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.semi.rust"
+      },
+      {
+        "start": 223,
+        "end": 224,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 224,
+        "end": 225,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 225,
+        "end": 226,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 226,
+        "end": 230,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.declaration.type.rust storage.type.rust"
+      },
+      {
+        "start": 230,
+        "end": 231,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 231,
+        "end": 236,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.declaration.rust"
+      },
+      {
+        "start": 236,
+        "end": 237,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 237,
+        "end": 238,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 238,
+        "end": 239,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 245,
+        "end": 246,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 246,
+        "end": 252,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.rust"
+      },
+      {
+        "start": 252,
+        "end": 253,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 253,
+        "end": 254,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 254,
+        "end": 255,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "lifetimes": {
+    "source": "fn borrow<'a, 'b: 'a>(x: &'a str, y: &'b mut [u8]) -> &'a str { x }\n'outer: loop { break 'outer; }\nlet c = 'é';\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 2,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 3,
+        "end": 9,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.comma.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.other.rust"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 29,
+        "end": 32,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.primitive.rust"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.comma.rust"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.other.rust"
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust storage.modifier.mut.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.square.rust"
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.square.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.arrow.skinny.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 58,
+        "end": 61,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.primitive.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 69,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 89,
+        "end": 90,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.definition.lifetime.rust"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.lifetime.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 97,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 99,
+        "end": 102,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 102,
+        "end": 103,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 105,
+        "end": 106,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 106,
+        "end": 107,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 107,
+        "end": 108,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 108,
+        "end": 110,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust"
+      },
+      {
+        "start": 110,
+        "end": 111,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.single.char.rust punctuation.definition.char.rust"
+      },
+      {
+        "start": 111,
+        "end": 112,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 112,
+        "end": 113,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "macros": {
+    "source": "macro_rules! example { ($x:expr) => { vec![$x] }; }\nlet x = example!(1);\nstd::println!(\"{:?}\", x);\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 12,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rules.rust entity.name.function.macro.rules.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.rules.rust"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rules.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.rules.rust"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.rules.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust keyword.operator.macro.dollar.rust"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust variable.other.metavariable.name.rust"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust variable.other.metavariable.specifier.rust"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 33,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.arrow.fat.rust"
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 42,
+        "end": 43,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.square.rust"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust keyword.operator.macro.dollar.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.macro.metavariable.rust variable.other.metavariable.name.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.square.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 52,
+        "end": 55,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 73,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.namespace.rust"
+      },
+      {
+        "start": 76,
+        "end": 78,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.namespace.rust"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust meta.interpolation.rust punctuation.definition.interpolation.rust"
+      },
+      {
+        "start": 89,
+        "end": 91,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust meta.interpolation.rust"
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust meta.interpolation.rust punctuation.definition.interpolation.rust"
+      },
+      {
+        "start": 92,
+        "end": 93,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 93,
+        "end": 94,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 97,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "control": {
+    "source": "async fn run() -> Result<(), Error> {\n    for x in 0..10 { if x > 2 { continue; } else { break; } }\n    match value { Some(x) => return Ok(x.await?), _ => unreachable!() }\n}\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 5,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.arrow.skinny.rust"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.rust"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.comma.rust"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.type.rust"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 48,
+        "end": 50,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.range.rust"
+      },
+      {
+        "start": 54,
+        "end": 56,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 59,
+        "end": 61,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.comparison.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 79,
+        "end": 80,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 96,
+        "end": 97,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 97,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 100,
+        "end": 104,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 109,
+        "end": 110,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 110,
+        "end": 115,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 115,
+        "end": 116,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 116,
+        "end": 117,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 117,
+        "end": 118,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.option.rust"
+      },
+      {
+        "start": 122,
+        "end": 123,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 123,
+        "end": 124,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 124,
+        "end": 125,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 125,
+        "end": 126,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 126,
+        "end": 128,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.arrow.fat.rust"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 129,
+        "end": 135,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 135,
+        "end": 136,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 136,
+        "end": 138,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.result.rust"
+      },
+      {
+        "start": 138,
+        "end": 139,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 139,
+        "end": 140,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 140,
+        "end": 141,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.access.dot.rust"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.control.rust"
+      },
+      {
+        "start": 146,
+        "end": 147,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.question.rust"
+      },
+      {
+        "start": 147,
+        "end": 148,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 148,
+        "end": 149,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.comma.rust"
+      },
+      {
+        "start": 149,
+        "end": 150,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 150,
+        "end": 151,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 151,
+        "end": 152,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 152,
+        "end": 154,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.arrow.fat.rust"
+      },
+      {
+        "start": 154,
+        "end": 155,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 155,
+        "end": 167,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.macro.rust entity.name.function.macro.rust"
+      },
+      {
+        "start": 167,
+        "end": 168,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 168,
+        "end": 169,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 169,
+        "end": 170,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 170,
+        "end": 171,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 171,
+        "end": 172,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 172,
+        "end": 173,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 173,
+        "end": 174,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "unicode": {
+    "source": "// Привіт 😀\nfn привіт(імʼя: &str) { let змінна = \"😀 й\"; }\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 2,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 2,
+        "end": 20,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 23,
+        "end": 36,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 48,
+        "end": 51,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.primitive.rust"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 55,
+        "end": 58,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 58,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 84,
+        "end": 85,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "operators": {
+    "source": "let x = a::b(c.field).unwrap()?;\nx += 1; let y = &mut x; let z = a && b || !c;\nlet f = |x: i32| -> i32 { x << 2 };\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.namespace.rust"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.namespace.rust"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.function.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust variable.other.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust keyword.operator.access.dot.rust"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.access.dot.rust"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust entity.name.function.rust"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.question.rust"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.rust"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 50,
+        "end": 53,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust storage.modifier.mut.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 57,
+        "end": 60,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 66,
+        "end": 67,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 67,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 79,
+        "end": 82,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 84,
+        "end": 85,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 89,
+        "end": 90,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 90,
+        "end": 91,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 91,
+        "end": 94,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 95,
+        "end": 96,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 96,
+        "end": 98,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.arrow.skinny.rust"
+      },
+      {
+        "start": 98,
+        "end": 99,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 99,
+        "end": 102,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 102,
+        "end": 103,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 105,
+        "end": 106,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 106,
+        "end": 107,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 107,
+        "end": 109,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 109,
+        "end": 110,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 110,
+        "end": 111,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 111,
+        "end": 112,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 112,
+        "end": 113,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 113,
+        "end": 114,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 114,
+        "end": 115,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "multiline": {
+    "source": "let s = \"first\nsecond\\\nthird\";\n/* block\n /* nested\n end */\n outer */\nlet x = true;\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 41,
+        "end": 43,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust comment.block.rust"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust comment.block.rust"
+      },
+      {
+        "start": 51,
+        "end": 58,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust comment.block.rust"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.block.rust"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 69,
+        "end": 72,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "foreground": 13073851,
+        "font": 2,
+        "scope": "source.rust constant.language.bool.rust"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "incomplete": {
+    "source": "fn partial(\nlet s = r##\"open\n/* inside string\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 2,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 3,
+        "end": 10,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust variable.other.rust"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust string.quoted.double.rust string.quoted.byte.raw.rust"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust string.quoted.double.rust punctuation.definition.string.raw.rust"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust string.quoted.double.rust"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust string.quoted.double.rust"
+      }
+    ]
+  },
+  "shebang": {
+    "source": "#!/usr/bin/env rust-script\n#![allow(dead_code)]\nuse std::{io, path::Path};\nconst NAME: &str = \"test\";\nstatic GLOBAL: u8 = 7;\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 1,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.logical.rust"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 3,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.math.rust"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.definition.attribute.rust"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.attribute.rust"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust"
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.attribute.rust punctuation.brackets.attribute.rust"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 48,
+        "end": 51,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.use.rust keyword.other.rust"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust"
+      },
+      {
+        "start": 52,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust entity.name.namespace.rust"
+      },
+      {
+        "start": 55,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust keyword.operator.namespace.rust"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 58,
+        "end": 60,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust"
+      },
+      {
+        "start": 60,
+        "end": 61,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust punctuation.comma.rust"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust"
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust entity.name.namespace.rust"
+      },
+      {
+        "start": 66,
+        "end": 68,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust keyword.operator.namespace.rust"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust entity.name.type.rust"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.use.rust punctuation.semi.rust"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust storage.type.rust"
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 81,
+        "end": 85,
+        "foreground": 13073851,
+        "font": 2,
+        "scope": "source.rust constant.other.caps.rust"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.borrow.and.rust"
+      },
+      {
+        "start": 88,
+        "end": 91,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.primitive.rust"
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 92,
+        "end": 93,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 93,
+        "end": 94,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 99,
+        "end": 100,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 101,
+        "end": 102,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 102,
+        "end": 108,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust storage.modifier.rust"
+      },
+      {
+        "start": 108,
+        "end": 109,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "foreground": 13073851,
+        "font": 2,
+        "scope": "source.rust constant.other.caps.rust"
+      },
+      {
+        "start": 115,
+        "end": 116,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.key-value.rust"
+      },
+      {
+        "start": 116,
+        "end": 117,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 117,
+        "end": 119,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust entity.name.type.numeric.rust"
+      },
+      {
+        "start": 119,
+        "end": 120,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 120,
+        "end": 121,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 121,
+        "end": 122,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 122,
+        "end": 123,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 123,
+        "end": 124,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 124,
+        "end": 125,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "doc_markdown": {
+    "source": "/// # Heading\n/// *bold* [link](https://example.test)\n/// ```rust\n/// let x = 1;\n/// ```\nfn documented() {}\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 3,
+        "end": 13,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 17,
+        "end": 53,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 54,
+        "end": 57,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 66,
+        "end": 69,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 80,
+        "end": 81,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 81,
+        "end": 84,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.documentation.rust"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 89,
+        "end": 91,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 102,
+        "end": 103,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 105,
+        "end": 106,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 106,
+        "end": 107,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 107,
+        "end": 108,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "crlf": {
+    "source": "pub fn main() {\r\n    // comment\r\n    let x = \"é\";\r\n}\r\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "foreground": 5679349,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust entity.name.function.rust"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 17,
+        "end": 21,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust punctuation.definition.comment.rust"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "foreground": 8027781,
+        "font": 0,
+        "scope": "source.rust comment.line.double-slash.rust"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 41,
+        "end": 42,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 42,
+        "end": 43,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "foreground": 6990707,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.brackets.curly.rust"
+      },
+      {
+        "start": 53,
+        "end": 55,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  },
+  "no_newline": {
+    "source": "let x = 1;",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 3,
+        "foreground": 13602413,
+        "font": 0,
+        "scope": "source.rust keyword.other.rust storage.type.rust"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust variable.other.rust"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust keyword.operator.assignment.equal.rust"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "foreground": 2796728,
+        "font": 2,
+        "scope": "source.rust constant.numeric.decimal.rust"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust punctuation.semi.rust"
+      }
+    ]
+  },
+  "empty_line": {
+    "source": "\n",
+    "tokens": [
+      {
+        "start": 0,
+        "end": 1,
+        "foreground": 12369604,
+        "font": 0,
+        "scope": "source.rust"
+      }
+    ]
+  }
+}

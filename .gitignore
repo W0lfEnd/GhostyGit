@@ -1,0 +1,9 @@
+.references/
+/target/
+.tools/
+/artifacts/
+/.idea/
+/design-qa.md
+/docs/PLAN.md
+/docs/REFERENCES.md
+/docs/TASKS.md

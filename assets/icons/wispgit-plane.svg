@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">WispGit — Paper Plane</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#1554CE" stroke="#4078E7"/>
+  <path d="M13 44L18 39M15 53L21 47" fill="none" stroke="#8ADFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M10 29L53 12L44 51L28 40L24 47L23 35Z" fill="#F2FAFF"/>
+  <path d="M23 35L47 18L28 40L24 47Z" fill="#8ADFFF"/>
+  <path d="M28 40L32 43L24 47Z" fill="#50B6F4"/>
+</svg>

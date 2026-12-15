@@ -1,0 +1,3598 @@
+{
+  "word-next": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-next": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-previous": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-previous": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-punctuation": {
+    "initial": "foo::bar.baz(x)+=y;",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step4": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step5": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step6": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step7": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step8": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step9": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step10": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step11": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step12": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 19,
+        "start": 19,
+        "end": 19
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-punctuation": {
+    "initial": "foo::bar.baz(x)+=y;",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step4": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step5": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step6": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step7": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step8": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step9": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step10": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step11": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step12": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 19,
+        "start": 19,
+        "end": 19
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-back-punctuation": {
+    "initial": "foo::bar.baz(x)+=y;",
+    "commands": [
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step2": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step3": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step4": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step5": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step6": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step7": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step8": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step9": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-back-punctuation": {
+    "initial": "foo::bar.baz(x)+=y;",
+    "commands": [
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step2": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step3": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step4": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step5": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step6": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step7": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step8": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step9": {
+        "text": "foo::bar.baz(x)+=y;",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-identifiers": {
+    "initial": "one_two camelCase HTTPServer $foo 42bar",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step3": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step4": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 28,
+        "start": 28,
+        "end": 28
+      },
+      "step5": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 33,
+        "start": 33,
+        "end": 33
+      },
+      "step6": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 39,
+        "start": 39,
+        "end": 39
+      },
+      "step7": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 39,
+        "start": 39,
+        "end": 39
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-identifiers": {
+    "initial": "one_two camelCase HTTPServer $foo 42bar",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step3": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step4": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 28,
+        "start": 28,
+        "end": 28
+      },
+      "step5": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 30,
+        "start": 30,
+        "end": 30
+      },
+      "step6": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 33,
+        "start": 33,
+        "end": 33
+      },
+      "step7": {
+        "text": "one_two camelCase HTTPServer $foo 42bar",
+        "caret": 39,
+        "start": 39,
+        "end": 39
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-braces": {
+    "initial": "(foo){bar}[baz]=>end",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step3": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step5": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step6": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step7": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step8": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step9": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step10": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step11": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      },
+      "step12": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step13": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 20,
+        "start": 20,
+        "end": 20
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-braces": {
+    "initial": "(foo){bar}[baz]=>end",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step3": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step5": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step6": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step7": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step8": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step9": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step10": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step11": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step12": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 20,
+        "start": 20,
+        "end": 20
+      },
+      "step13": {
+        "text": "(foo){bar}[baz]=>end",
+        "caret": 20,
+        "start": 20,
+        "end": 20
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-strings": {
+    "initial": "fn f(){let x=\"abc\";vec![x];}",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step3": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step5": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step6": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step7": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step8": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step9": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step10": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step11": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 19,
+        "start": 19,
+        "end": 19
+      },
+      "step12": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 22,
+        "start": 22,
+        "end": 22
+      },
+      "step13": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      },
+      "step14": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 24,
+        "start": 24,
+        "end": 24
+      },
+      "step15": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 25,
+        "start": 25,
+        "end": 25
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-strings": {
+    "initial": "fn f(){let x=\"abc\";vec![x];}",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step3": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step5": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step6": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step7": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step8": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step9": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step10": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step11": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step12": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step13": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 19,
+        "start": 19,
+        "end": 19
+      },
+      "step14": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 22,
+        "start": 22,
+        "end": 22
+      },
+      "step15": {
+        "text": "fn f(){let x=\"abc\";vec![x];}",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-unicode": {
+    "initial": "Привіт café αβ 中文 😀 á end",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step3": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step4": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      },
+      "step5": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 30,
+        "start": 30,
+        "end": 30
+      },
+      "step6": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 35,
+        "start": 35,
+        "end": 35
+      },
+      "step7": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 39,
+        "start": 39,
+        "end": 39
+      },
+      "step8": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 43,
+        "start": 43,
+        "end": 43
+      },
+      "step9": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 43,
+        "start": 43,
+        "end": 43
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-unicode": {
+    "initial": "Привіт café αβ 中文 😀 á end",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step3": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step4": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      },
+      "step5": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 30,
+        "start": 30,
+        "end": 30
+      },
+      "step6": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 35,
+        "start": 35,
+        "end": 35
+      },
+      "step7": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 39,
+        "start": 39,
+        "end": 39
+      },
+      "step8": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 43,
+        "start": 43,
+        "end": 43
+      },
+      "step9": {
+        "text": "Привіт café αβ 中文 😀 á end",
+        "caret": 43,
+        "start": 43,
+        "end": 43
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-lines": {
+    "initial": "one  \n\n  two\nthree",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step4": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step6": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step7": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step8": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step9": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step10": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step11": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-lines": {
+    "initial": "one  \n\n  two\nthree",
+    "commands": [
+      "S:0,0",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorNextWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step4": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step6": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step7": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step8": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 18,
+        "start": 18,
+        "end": 18
+      },
+      "step9": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step10": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step11": {
+        "text": "one  \n\n  two\nthree",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-select": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:2,2",
+      "K:EditorNextWordWithSelection",
+      "K:EditorNextWordWithSelection",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 2,
+        "end": 5
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 2,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 2,
+        "end": 6
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 2
+      },
+      "step6": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-select": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:2,2",
+      "K:EditorNextWordWithSelection",
+      "K:EditorNextWordWithSelection",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 2,
+        "end": 5
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 2,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 2,
+        "end": 6
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 2
+      },
+      "step6": {
+        "text": "alpha beta gamma",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-reversed": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:13,8",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorNextWordWithSelection",
+      "K:EditorPreviousWord",
+      "K:EditorNextWord"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 8,
+        "start": 8,
+        "end": 13
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 13
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 13
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-reversed": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:13,8",
+      "K:EditorPreviousWordWithSelection",
+      "K:EditorNextWordWithSelection",
+      "K:EditorPreviousWord",
+      "K:EditorNextWord"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 8,
+        "start": 8,
+        "end": 13
+      },
+      "step2": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 13
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 13
+      },
+      "step4": {
+        "text": "alpha beta gamma",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "word-boundary-selection": {
+    "initial": "alpha beta",
+    "commands": [
+      "S:0,all",
+      "K:EditorNextWord",
+      "K:EditorNextWordWithSelection",
+      "S:all,0",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWordWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step2": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step3": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      },
+      "step5": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      },
+      "step6": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-word-boundary-selection": {
+    "initial": "alpha beta",
+    "commands": [
+      "S:0,all",
+      "K:EditorNextWord",
+      "K:EditorNextWordWithSelection",
+      "S:all,0",
+      "K:EditorPreviousWord",
+      "K:EditorPreviousWordWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step2": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step3": {
+        "text": "alpha beta",
+        "caret": 10,
+        "start": 0,
+        "end": 10
+      },
+      "step4": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      },
+      "step5": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      },
+      "step6": {
+        "text": "alpha beta",
+        "caret": 0,
+        "start": 0,
+        "end": 10
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "home-indent": {
+    "initial": "    alpha\n\tbeta",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "S:7,7",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "    alpha\n\tbeta",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "    alpha\n\tbeta",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "    alpha\n\tbeta",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step4": {
+        "text": "    alpha\n\tbeta",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "    alpha\n\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step6": {
+        "text": "    alpha\n\tbeta",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step7": {
+        "text": "    alpha\n\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-home-indent": {
+    "initial": "    alpha\n\tbeta",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "S:7,7",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "    alpha\n\tbeta",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "    alpha\n\tbeta",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "    alpha\n\tbeta",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step4": {
+        "text": "    alpha\n\tbeta",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "    alpha\n\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step6": {
+        "text": "    alpha\n\tbeta",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step7": {
+        "text": "    alpha\n\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "home-blank": {
+    "initial": "  alpha\n    \n\n  beta",
+    "commands": [
+      "S:12,12",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "S:13,13",
+      "K:EditorLineStart",
+      "K:EditorLineStart"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step2": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step3": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step4": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step5": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step6": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step7": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-home-blank": {
+    "initial": "  alpha\n    \n\n  beta",
+    "commands": [
+      "S:12,12",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "K:EditorLineStart",
+      "S:13,13",
+      "K:EditorLineStart",
+      "K:EditorLineStart"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step2": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step3": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step4": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step5": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step6": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step7": {
+        "text": "  alpha\n    \n\n  beta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "home-select": {
+    "initial": "    alpha\n  beta",
+    "commands": [
+      "S:8,8",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineEndWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "    alpha\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step2": {
+        "text": "    alpha\n  beta",
+        "caret": 4,
+        "start": 4,
+        "end": 8
+      },
+      "step3": {
+        "text": "    alpha\n  beta",
+        "caret": 0,
+        "start": 0,
+        "end": 8
+      },
+      "step4": {
+        "text": "    alpha\n  beta",
+        "caret": 4,
+        "start": 4,
+        "end": 8
+      },
+      "step5": {
+        "text": "    alpha\n  beta",
+        "caret": 9,
+        "start": 8,
+        "end": 9
+      },
+      "step6": {
+        "text": "    alpha\n  beta",
+        "caret": 9,
+        "start": 8,
+        "end": 9
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-home-select": {
+    "initial": "    alpha\n  beta",
+    "commands": [
+      "S:8,8",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineEndWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "    alpha\n  beta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step2": {
+        "text": "    alpha\n  beta",
+        "caret": 4,
+        "start": 4,
+        "end": 8
+      },
+      "step3": {
+        "text": "    alpha\n  beta",
+        "caret": 0,
+        "start": 0,
+        "end": 8
+      },
+      "step4": {
+        "text": "    alpha\n  beta",
+        "caret": 4,
+        "start": 4,
+        "end": 8
+      },
+      "step5": {
+        "text": "    alpha\n  beta",
+        "caret": 9,
+        "start": 8,
+        "end": 9
+      },
+      "step6": {
+        "text": "    alpha\n  beta",
+        "caret": 9,
+        "start": 8,
+        "end": 9
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "end-select": {
+    "initial": "abc   \nxy",
+    "commands": [
+      "S:1,1",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineEnd"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "abc   \nxy",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step2": {
+        "text": "abc   \nxy",
+        "caret": 3,
+        "start": 1,
+        "end": 3
+      },
+      "step3": {
+        "text": "abc   \nxy",
+        "caret": 6,
+        "start": 1,
+        "end": 6
+      },
+      "step4": {
+        "text": "abc   \nxy",
+        "caret": 0,
+        "start": 0,
+        "end": 1
+      },
+      "step5": {
+        "text": "abc   \nxy",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-end-select": {
+    "initial": "abc   \nxy",
+    "commands": [
+      "S:1,1",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineEndWithSelection",
+      "K:EditorLineStartWithSelection",
+      "K:EditorLineEnd"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "abc   \nxy",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step2": {
+        "text": "abc   \nxy",
+        "caret": 3,
+        "start": 1,
+        "end": 3
+      },
+      "step3": {
+        "text": "abc   \nxy",
+        "caret": 6,
+        "start": 1,
+        "end": 6
+      },
+      "step4": {
+        "text": "abc   \nxy",
+        "caret": 0,
+        "start": 0,
+        "end": 1
+      },
+      "step5": {
+        "text": "abc   \nxy",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-column": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUp",
+      "K:EditorUp"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-column": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUp",
+      "K:EditorUp"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-selection": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDownWithSelection",
+      "K:EditorDownWithSelection",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 6,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 17,
+        "start": 6,
+        "end": 17
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 6,
+        "end": 10
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-selection": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDownWithSelection",
+      "K:EditorDownWithSelection",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 6,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 17,
+        "start": 6,
+        "end": 17
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 6,
+        "end": 10
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-reset": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDown",
+      "K:EditorLeft",
+      "K:EditorDown",
+      "K:EditorUp",
+      "K:EditorLineEnd",
+      "K:EditorDown"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step6": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step7": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-reset": {
+    "initial": "abcdefgh\nx\nabcdefgh",
+    "commands": [
+      "S:6,6",
+      "K:EditorDown",
+      "K:EditorLeft",
+      "K:EditorDown",
+      "K:EditorUp",
+      "K:EditorLineEnd",
+      "K:EditorDown"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step2": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step3": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step4": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step5": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "step6": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step7": {
+        "text": "abcdefgh\nx\nabcdefgh",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-tabs": {
+    "initial": "a\tbeta\nx\na\tbeta",
+    "commands": [
+      "S:4,4",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step3": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step4": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 8,
+        "start": 8,
+        "end": 13
+      },
+      "step5": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 13
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-tabs": {
+    "initial": "a\tbeta\nx\na\tbeta",
+    "commands": [
+      "S:4,4",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step3": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      },
+      "step4": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 8,
+        "start": 8,
+        "end": 13
+      },
+      "step5": {
+        "text": "a\tbeta\nx\na\tbeta",
+        "caret": 4,
+        "start": 4,
+        "end": 13
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-unicode": {
+    "initial": "α😀áxyz\nq\nα😀áxyz",
+    "commands": [
+      "S:7,7",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step3": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 26,
+        "start": 26,
+        "end": 26
+      },
+      "step4": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 14,
+        "start": 14,
+        "end": 26
+      },
+      "step5": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 11,
+        "start": 11,
+        "end": 26
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-unicode": {
+    "initial": "α😀áxyz\nq\nα😀áxyz",
+    "commands": [
+      "S:7,7",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "step2": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step3": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 26,
+        "start": 26,
+        "end": 26
+      },
+      "step4": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 14,
+        "start": 14,
+        "end": 26
+      },
+      "step5": {
+        "text": "α😀áxyz\nq\nα😀áxyz",
+        "caret": 11,
+        "start": 11,
+        "end": 26
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "vertical-edge": {
+    "initial": "abc\ndef",
+    "commands": [
+      "S:2,2",
+      "K:EditorUp",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "abc\ndef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "abc\ndef",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "abc\ndef",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step4": {
+        "text": "abc\ndef",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "abc\ndef",
+        "caret": 2,
+        "start": 2,
+        "end": 7
+      },
+      "step6": {
+        "text": "abc\ndef",
+        "caret": 0,
+        "start": 0,
+        "end": 7
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-vertical-edge": {
+    "initial": "abc\ndef",
+    "commands": [
+      "S:2,2",
+      "K:EditorUp",
+      "K:EditorDown",
+      "K:EditorDown",
+      "K:EditorUpWithSelection",
+      "K:EditorUpWithSelection"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "abc\ndef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "abc\ndef",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "abc\ndef",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step4": {
+        "text": "abc\ndef",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step5": {
+        "text": "abc\ndef",
+        "caret": 2,
+        "start": 2,
+        "end": 7
+      },
+      "step6": {
+        "text": "abc\ndef",
+        "caret": 0,
+        "start": 0,
+        "end": 7
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "document-selection": {
+    "initial": "one\ntwo\nthree",
+    "commands": [
+      "S:5,5",
+      "K:EditorTextStartWithSelection",
+      "K:EditorTextEndWithSelection",
+      "K:EditorTextStartWithSelection",
+      "K:EditorTextEnd"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one\ntwo\nthree",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step2": {
+        "text": "one\ntwo\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 5
+      },
+      "step3": {
+        "text": "one\ntwo\nthree",
+        "caret": 13,
+        "start": 5,
+        "end": 13
+      },
+      "step4": {
+        "text": "one\ntwo\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 5
+      },
+      "step5": {
+        "text": "one\ntwo\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-document-selection": {
+    "initial": "one\ntwo\nthree",
+    "commands": [
+      "S:5,5",
+      "K:EditorTextStartWithSelection",
+      "K:EditorTextEndWithSelection",
+      "K:EditorTextStartWithSelection",
+      "K:EditorTextEnd"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one\ntwo\nthree",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step2": {
+        "text": "one\ntwo\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 5
+      },
+      "step3": {
+        "text": "one\ntwo\nthree",
+        "caret": 13,
+        "start": 5,
+        "end": 13
+      },
+      "step4": {
+        "text": "one\ntwo\nthree",
+        "caret": 0,
+        "start": 0,
+        "end": 5
+      },
+      "step5": {
+        "text": "one\ntwo\nthree",
+        "caret": 13,
+        "start": 13,
+        "end": 13
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-word-start": {
+    "initial": "alpha beta  gamma",
+    "commands": [
+      "K:EditorDeleteToWordStart",
+      "K:EditorDeleteToWordStart",
+      "K:EditorDeleteToWordStart",
+      "U",
+      "U",
+      "U",
+      "R",
+      "R",
+      "R"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta  ",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step2": {
+        "text": "alpha ",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step5": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step6": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step7": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step8": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step9": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-word-start": {
+    "initial": "alpha beta  gamma",
+    "commands": [
+      "K:EditorDeleteToWordStart",
+      "K:EditorDeleteToWordStart",
+      "K:EditorDeleteToWordStart",
+      "U",
+      "U",
+      "U",
+      "R",
+      "R",
+      "R"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta  ",
+        "caret": 12,
+        "start": 12,
+        "end": 12
+      },
+      "step2": {
+        "text": "alpha ",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step5": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step6": {
+        "text": "alpha beta  gamma",
+        "caret": 17,
+        "start": 17,
+        "end": 17
+      },
+      "step7": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step8": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step9": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-word-end": {
+    "initial": "alpha beta  gamma",
+    "commands": [
+      "S:0,0",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "U",
+      "U",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": " beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step5": {
+        "text": "gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step6": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step7": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step8": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step9": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-word-end": {
+    "initial": "alpha beta  gamma",
+    "commands": [
+      "S:0,0",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "U",
+      "U",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": " beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step5": {
+        "text": "gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step6": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step7": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step8": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step9": {
+        "text": "alpha beta  gamma",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-selected-word": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:4,10",
+      "K:EditorDeleteToWordStart",
+      "U",
+      "K:EditorDeleteToWordEnd",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      },
+      "step2": {
+        "text": "alph gamma",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      },
+      "step4": {
+        "text": "alph gamma",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-selected-word": {
+    "initial": "alpha beta gamma",
+    "commands": [
+      "S:4,10",
+      "K:EditorDeleteToWordStart",
+      "U",
+      "K:EditorDeleteToWordEnd",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      },
+      "step2": {
+        "text": "alph gamma",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      },
+      "step4": {
+        "text": "alph gamma",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "alpha beta gamma",
+        "caret": 10,
+        "start": 4,
+        "end": 10
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-quotes": {
+    "initial": "one \"two three\" next",
+    "commands": [
+      "S:4,4",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:15,15",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one \"two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "one two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "one \"two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "one \"two three\" next",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step5": {
+        "text": "one \"two three next",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step6": {
+        "text": "one \"two three\" next",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-quotes": {
+    "initial": "one \"two three\" next",
+    "commands": [
+      "S:4,4",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:15,15",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one \"two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "one two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "one \"two three\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "one \"two three\" next",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      },
+      "step5": {
+        "text": "one \"two three next",
+        "caret": 14,
+        "start": 14,
+        "end": 14
+      },
+      "step6": {
+        "text": "one \"two three\" next",
+        "caret": 15,
+        "start": 15,
+        "end": 15
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-single-quote": {
+    "initial": "one \"two\" next",
+    "commands": [
+      "S:4,4",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:10,10",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one \"two\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "one  next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "one \"two\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "one \"two\" next",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step5": {
+        "text": "one next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step6": {
+        "text": "one \"two\" next",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-single-quote": {
+    "initial": "one \"two\" next",
+    "commands": [
+      "S:4,4",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:10,10",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one \"two\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step2": {
+        "text": "one two\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "one \"two\" next",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step4": {
+        "text": "one \"two\" next",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      },
+      "step5": {
+        "text": "one \"twonext",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "step6": {
+        "text": "one \"two\" next",
+        "caret": 10,
+        "start": 10,
+        "end": 10
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-empty-quote": {
+    "initial": "\"\"",
+    "commands": [
+      "S:0,0",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:2,2",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "\"\"",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "\"",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "\"\"",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "\"\"",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step5": {
+        "text": "\"",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step6": {
+        "text": "\"\"",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-empty-quote": {
+    "initial": "\"\"",
+    "commands": [
+      "S:0,0",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "S:2,2",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "\"\"",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step3": {
+        "text": "\"\"",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "\"\"",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step5": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step6": {
+        "text": "\"\"",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "delete-word-newline": {
+    "initial": "one  \n  two\nthree",
+    "commands": [
+      "S:3,3",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "U",
+      "S:7,7",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": false,
+    "states": {
+      "step1": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "one\n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "one  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step4": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step5": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step6": {
+        "text": "one  \n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step7": {
+        "text": "one  \n two\nthree",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step8": {
+        "text": "one  \n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      }
+    },
+    "highlighter": "com.intellij.openapi.editor.ex.util.LexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  },
+  "rust-delete-word-newline": {
+    "initial": "one  \n  two\nthree",
+    "commands": [
+      "S:3,3",
+      "K:EditorDeleteToWordEnd",
+      "K:EditorDeleteToWordEnd",
+      "U",
+      "U",
+      "S:7,7",
+      "K:EditorDeleteToWordStart",
+      "U"
+    ],
+    "rust": true,
+    "states": {
+      "step1": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "one\n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "one  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step4": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step5": {
+        "text": "one  \n  two\nthree",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step6": {
+        "text": "one  \n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "step7": {
+        "text": "one  \n two\nthree",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step8": {
+        "text": "one  \n  two\nthree",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      }
+    },
+    "highlighter": "org.jetbrains.plugins.textmate.language.syntax.highlighting.TextMateEditorHighlighterProvider$TextMateLexerEditorHighlighter",
+    "options": "CaretStopOptions(backwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=true, isAtEnd=false), lineStop=CaretStop(isAtStart=false, isAtEnd=true)), forwardPolicy=CaretStopPolicy(wordStop=CaretStop(isAtStart=false, isAtEnd=true), lineStop=CaretStop(isAtStart=true, isAtEnd=false)))"
+  }
+}

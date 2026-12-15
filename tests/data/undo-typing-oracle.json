@@ -1,0 +1,243 @@
+{
+  "typing": {
+    "initial": "",
+    "commands": [
+      "T:hello world"
+    ],
+    "states": {
+      "after": "hello world",
+      "undo1": "",
+      "redo1": "hello world"
+    }
+  },
+  "punctuation": {
+    "initial": "",
+    "commands": [
+      "T:one, two. three!"
+    ],
+    "states": {
+      "after": "one, two. three!",
+      "undo1": "",
+      "redo1": "one, two. three!"
+    }
+  },
+  "unicode": {
+    "initial": "",
+    "commands": [
+      "T:Привіт 😀 café"
+    ],
+    "states": {
+      "after": "Привіт 😀 café",
+      "undo1": "",
+      "redo1": "Привіт 😀 café"
+    }
+  },
+  "left-right": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "K:EditorRight",
+      "T:d"
+    ],
+    "states": {
+      "after": "abcd",
+      "undo1": "abc",
+      "undo2": "",
+      "redo1": "abc",
+      "redo2": "abcd"
+    }
+  },
+  "left": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "T:X"
+    ],
+    "states": {
+      "after": "abXc",
+      "undo1": "abc",
+      "undo2": "",
+      "redo1": "abc",
+      "redo2": "abXc"
+    }
+  },
+  "home-noop": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLineEnd",
+      "T:d"
+    ],
+    "states": {
+      "after": "abcd",
+      "undo1": "abc",
+      "undo2": "",
+      "redo1": "abc",
+      "redo2": "abcd"
+    }
+  },
+  "backspace": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": "abc",
+      "undo1": "abcdef",
+      "redo1": "abc"
+    }
+  },
+  "delete": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorDelete",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": "cdef",
+      "undo1": "abcdef",
+      "redo1": "cdef"
+    }
+  },
+  "delete-direction": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeft",
+      "K:EditorBackSpace",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": "abcd",
+      "undo1": "abcdef",
+      "redo1": "abcd"
+    }
+  },
+  "typing-backspace": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "T:XY"
+    ],
+    "states": {
+      "after": "aXY",
+      "undo1": "a",
+      "undo2": "abc",
+      "undo3": "",
+      "redo1": "abc",
+      "redo2": "a",
+      "redo3": "aXY"
+    }
+  },
+  "backspace-newline": {
+    "initial": "ab\ncd",
+    "commands": [
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": "a",
+      "undo1": "ab",
+      "undo2": "ab\n",
+      "undo3": "ab\ncd",
+      "redo1": "ab\n",
+      "redo2": "ab",
+      "redo3": "a"
+    }
+  },
+  "delete-newline": {
+    "initial": "ab\ncd",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorUp",
+      "K:EditorLineStart",
+      "K:EditorDelete",
+      "K:EditorDelete",
+      "K:EditorDelete",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": "d",
+      "undo1": "cd",
+      "undo2": "\ncd",
+      "undo3": "ab\ncd",
+      "redo1": "\ncd",
+      "redo2": "cd",
+      "redo3": "d"
+    }
+  },
+  "enter": {
+    "initial": "",
+    "commands": [
+      "T:ab",
+      "K:EditorEnter",
+      "K:EditorEnter",
+      "T:cd"
+    ],
+    "states": {
+      "after": "ab\n\ncd",
+      "undo1": "ab\n\n",
+      "undo2": "ab\n",
+      "undo3": "ab",
+      "undo4": "",
+      "redo1": "ab",
+      "redo2": "ab\n",
+      "redo3": "ab\n\n",
+      "redo4": "ab\n\ncd"
+    }
+  },
+  "tab": {
+    "initial": "",
+    "commands": [
+      "T:a",
+      "K:EditorTab",
+      "K:EditorTab",
+      "T:b"
+    ],
+    "states": {
+      "after": "a       b",
+      "undo1": "a       ",
+      "undo2": "a",
+      "undo3": "",
+      "redo1": "a",
+      "redo2": "a       ",
+      "redo3": "a       b"
+    }
+  },
+  "selection": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeftWithSelection",
+      "K:EditorLeftWithSelection",
+      "T:XY",
+      "T:Z"
+    ],
+    "states": {
+      "after": "abcdXYZ",
+      "undo1": "abcdef",
+      "redo1": "abcdXYZ"
+    }
+  },
+  "selected-delete": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeftWithSelection",
+      "K:EditorLeftWithSelection",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": "abc",
+      "undo1": "abcdef",
+      "redo1": "abc"
+    }
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "typing": {
+    "initial": "",
+    "commands": [
+      "T:hello world"
+    ],
+    "states": {
+      "after": {
+        "text": "hello world",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      },
+      "undo1": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "hello world",
+        "caret": 11,
+        "start": 11,
+        "end": 11
+      }
+    }
+  },
+  "punctuation": {
+    "initial": "",
+    "commands": [
+      "T:one, two. three!"
+    ],
+    "states": {
+      "after": {
+        "text": "one, two. three!",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      },
+      "undo1": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "one, two. three!",
+        "caret": 16,
+        "start": 16,
+        "end": 16
+      }
+    }
+  },
+  "unicode": {
+    "initial": "",
+    "commands": [
+      "T:Привіт 😀 café"
+    ],
+    "states": {
+      "after": {
+        "text": "Привіт 😀 café",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      },
+      "undo1": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "Привіт 😀 café",
+        "caret": 23,
+        "start": 23,
+        "end": 23
+      }
+    }
+  },
+  "left-right": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "K:EditorRight",
+      "T:d"
+    ],
+    "states": {
+      "after": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "undo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo2": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo2": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "left": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "T:X"
+    ],
+    "states": {
+      "after": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo1": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "undo2": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo2": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "redo3": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "home-noop": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLineEnd",
+      "T:d"
+    ],
+    "states": {
+      "after": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "undo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo2": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo2": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "backspace": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo1": {
+        "text": "abcdef",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "delete": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorDelete",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": {
+        "text": "cdef",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo1": {
+        "text": "abcdef",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "cdef",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    }
+  },
+  "delete-direction": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeft",
+      "K:EditorBackSpace",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "undo1": {
+        "text": "abcdef",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "redo1": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "typing-backspace": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "T:XY"
+    ],
+    "states": {
+      "after": {
+        "text": "aXY",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo1": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "undo2": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo2": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "redo3": {
+        "text": "aXY",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "backspace-newline": {
+    "initial": "ab\ncd",
+    "commands": [
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "undo1": {
+        "text": "ab",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "undo2": {
+        "text": "ab\n",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo3": {
+        "text": "ab\ncd",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "redo1": {
+        "text": "ab\n",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo2": {
+        "text": "ab",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "redo3": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      }
+    }
+  },
+  "delete-newline": {
+    "initial": "ab\ncd",
+    "commands": [
+      "K:EditorLineStart",
+      "K:EditorUp",
+      "K:EditorLineStart",
+      "K:EditorDelete",
+      "K:EditorDelete",
+      "K:EditorDelete",
+      "K:EditorDelete"
+    ],
+    "states": {
+      "after": {
+        "text": "d",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo1": {
+        "text": "cd",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo2": {
+        "text": "\ncd",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "undo3": {
+        "text": "ab\ncd",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "\ncd",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo2": {
+        "text": "cd",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo3": {
+        "text": "d",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      }
+    }
+  },
+  "enter": {
+    "initial": "",
+    "commands": [
+      "T:ab",
+      "K:EditorEnter",
+      "K:EditorEnter",
+      "T:cd"
+    ],
+    "states": {
+      "after": {
+        "text": "ab\n\ncd",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "undo1": {
+        "text": "ab\n\n",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "undo2": {
+        "text": "ab\n",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo3": {
+        "text": "ab",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "undo4": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "ab",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "redo2": {
+        "text": "ab\n",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "redo3": {
+        "text": "ab\n\n",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "redo4": {
+        "text": "ab\n\ncd",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      }
+    }
+  },
+  "tab": {
+    "initial": "",
+    "commands": [
+      "T:a",
+      "K:EditorTab",
+      "K:EditorTab",
+      "T:b"
+    ],
+    "states": {
+      "after": {
+        "text": "a       b",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      },
+      "undo1": {
+        "text": "a       ",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "undo2": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "undo3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "redo1": {
+        "text": "a",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "redo2": {
+        "text": "a       ",
+        "caret": 8,
+        "start": 8,
+        "end": 8
+      },
+      "redo3": {
+        "text": "a       b",
+        "caret": 9,
+        "start": 9,
+        "end": 9
+      }
+    }
+  },
+  "selection": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeftWithSelection",
+      "K:EditorLeftWithSelection",
+      "T:XY",
+      "T:Z"
+    ],
+    "states": {
+      "after": {
+        "text": "abcdXYZ",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      },
+      "undo1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 4,
+        "end": 6
+      },
+      "redo1": {
+        "text": "abcdXYZ",
+        "caret": 7,
+        "start": 7,
+        "end": 7
+      }
+    }
+  },
+  "selected-delete": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorLeftWithSelection",
+      "K:EditorLeftWithSelection",
+      "K:EditorBackSpace",
+      "K:EditorBackSpace"
+    ],
+    "states": {
+      "after": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "undo1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 4,
+        "end": 6
+      },
+      "redo1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  }
+}

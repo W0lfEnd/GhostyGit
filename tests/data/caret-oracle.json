@@ -1,0 +1,902 @@
+{
+  "typing-left": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step3": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step4": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step5": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step6": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "typing-selection": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,4",
+      "T:XY",
+      "S:0,2",
+      "U",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abXYef",
+        "caret": 2,
+        "start": 0,
+        "end": 2
+      },
+      "step4": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step6": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "reversed-selection": {
+    "initial": "abcdef",
+    "commands": [
+      "S:4,2",
+      "T:XY",
+      "S:1,1",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abXYef",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step4": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 4
+      },
+      "step6": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step7": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "noop-navigation": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLineEnd",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "two-groups": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "T:X",
+      "K:EditorLineStart",
+      "U",
+      "U",
+      "U",
+      "U",
+      "R",
+      "R",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step3": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step4": {
+        "text": "abXc",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step5": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step6": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step7": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step8": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step9": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step10": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step11": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step12": {
+        "text": "abXc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "selected-undo": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,4",
+      "T:XY",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step4": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "redo-moved": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,4",
+      "T:XY",
+      "U",
+      "K:EditorLeft",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step4": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step6": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "reversed-redo": {
+    "initial": "abcdef",
+    "commands": [
+      "S:4,2",
+      "T:XY",
+      "U",
+      "S:0,1",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 4
+      },
+      "step4": {
+        "text": "abcdef",
+        "caret": 1,
+        "start": 0,
+        "end": 1
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 4
+      },
+      "step6": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "indent-moved": {
+    "initial": "one\ntwo",
+    "commands": [
+      "S:0,all",
+      "K:Tab",
+      "S:1,1",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "one\ntwo",
+        "caret": 7,
+        "start": 0,
+        "end": 7
+      },
+      "step2": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      },
+      "step3": {
+        "text": "    one\n    two",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step4": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      },
+      "step5": {
+        "text": "one\ntwo",
+        "caret": 7,
+        "start": 0,
+        "end": 7
+      },
+      "step6": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      },
+      "step7": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      }
+    }
+  },
+  "deletion-moved": {
+    "initial": "abcdef",
+    "commands": [
+      "K:EditorBackSpace",
+      "K:EditorBackSpace",
+      "S:1,1",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcde",
+        "caret": 5,
+        "start": 5,
+        "end": 5
+      },
+      "step2": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abcd",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step4": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step6": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step7": {
+        "text": "abcd",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "unicode": {
+    "initial": "αβγ",
+    "commands": [
+      "S:1,1",
+      "T:Ω",
+      "S:0,0",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "αβγ",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "αΩβγ",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "αΩβγ",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "αΩβγ",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step5": {
+        "text": "αβγ",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step6": {
+        "text": "αΩβγ",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step7": {
+        "text": "αΩβγ",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "multiline": {
+    "initial": "one\ntwo",
+    "commands": [
+      "S:0,0",
+      "T:X",
+      "K:EditorDown",
+      "U",
+      "U",
+      "R",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "one\ntwo",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step2": {
+        "text": "Xone\ntwo",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step3": {
+        "text": "Xone\ntwo",
+        "caret": 6,
+        "start": 6,
+        "end": 6
+      },
+      "step4": {
+        "text": "Xone\ntwo",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step5": {
+        "text": "one\ntwo",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step6": {
+        "text": "Xone\ntwo",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step7": {
+        "text": "Xone\ntwo",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      }
+    }
+  },
+  "transparent-typing": {
+    "initial": "",
+    "commands": [
+      "T:abc",
+      "K:EditorLeft",
+      "U",
+      "R"
+    ],
+    "transparent": true,
+    "states": {
+      "step1": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step2": {
+        "text": "abc",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step3": {
+        "text": "",
+        "caret": 0,
+        "start": 0,
+        "end": 0
+      },
+      "step4": {
+        "text": "abc",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "transparent-redo": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,4",
+      "T:XY",
+      "U",
+      "K:EditorLeft",
+      "R"
+    ],
+    "transparent": true,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      },
+      "step3": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step4": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step5": {
+        "text": "abXYef",
+        "caret": 4,
+        "start": 4,
+        "end": 4
+      }
+    }
+  },
+  "transparent-indent": {
+    "initial": "one\ntwo",
+    "commands": [
+      "S:0,all",
+      "K:Tab",
+      "S:1,1",
+      "U",
+      "R"
+    ],
+    "transparent": true,
+    "states": {
+      "step1": {
+        "text": "one\ntwo",
+        "caret": 7,
+        "start": 0,
+        "end": 7
+      },
+      "step2": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      },
+      "step3": {
+        "text": "    one\n    two",
+        "caret": 1,
+        "start": 1,
+        "end": 1
+      },
+      "step4": {
+        "text": "one\ntwo",
+        "caret": 7,
+        "start": 0,
+        "end": 7
+      },
+      "step5": {
+        "text": "    one\n    two",
+        "caret": 15,
+        "start": 0,
+        "end": 15
+      }
+    }
+  },
+  "selection-direction": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,4",
+      "K:Tab",
+      "S:8,6",
+      "U",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step2": {
+        "text": "    abcdef",
+        "caret": 8,
+        "start": 6,
+        "end": 8
+      },
+      "step3": {
+        "text": "    abcdef",
+        "caret": 6,
+        "start": 6,
+        "end": 8
+      },
+      "step4": {
+        "text": "    abcdef",
+        "caret": 8,
+        "start": 6,
+        "end": 8
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 4,
+        "start": 2,
+        "end": 4
+      },
+      "step6": {
+        "text": "    abcdef",
+        "caret": 8,
+        "start": 6,
+        "end": 8
+      }
+    }
+  },
+  "selection-same-caret": {
+    "initial": "abcdef",
+    "commands": [
+      "S:2,2",
+      "T:X",
+      "S:0,3",
+      "U",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step2": {
+        "text": "abXcdef",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step3": {
+        "text": "abXcdef",
+        "caret": 3,
+        "start": 0,
+        "end": 3
+      },
+      "step4": {
+        "text": "abXcdef",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      },
+      "step5": {
+        "text": "abcdef",
+        "caret": 2,
+        "start": 2,
+        "end": 2
+      },
+      "step6": {
+        "text": "abXcdef",
+        "caret": 3,
+        "start": 3,
+        "end": 3
+      }
+    }
+  },
+  "no-history": {
+    "initial": "abc",
+    "commands": [
+      "S:0,2",
+      "U",
+      "R"
+    ],
+    "transparent": false,
+    "states": {
+      "step1": {
+        "text": "abc",
+        "caret": 2,
+        "start": 0,
+        "end": 2
+      },
+      "step2": {
+        "text": "abc",
+        "caret": 2,
+        "start": 0,
+        "end": 2
+      },
+      "step3": {
+        "text": "abc",
+        "caret": 2,
+        "start": 0,
+        "end": 2
+      }
+    }
+  }
+}

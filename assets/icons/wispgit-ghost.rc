@@ -1,0 +1,27 @@
+// GPUI loads resource 1 for the Windows window class.
+// The ICO contains raster renders of wispgit-ghost.svg at Windows icon sizes.
+1 ICON "wispgit-ghost.ico"
+
+1 VERSIONINFO
+FILEVERSION GHOSTYGIT_VERSION
+PRODUCTVERSION GHOSTYGIT_VERSION
+FILEOS 0x00040004
+FILETYPE 0x00000001
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "GhostyGit"
+            VALUE "FileVersion", GHOSTYGIT_VERSION_STRING
+            VALUE "InternalName", "ghostygit"
+            VALUE "OriginalFilename", "ghostygit.exe"
+            VALUE "ProductName", "GhostyGit"
+            VALUE "ProductVersion", GHOSTYGIT_VERSION_STRING
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

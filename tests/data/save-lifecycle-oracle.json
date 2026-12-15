@@ -1,0 +1,86 @@
+{
+  "edited-0": {
+    "memory": "edited first\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": true
+  },
+  "edited-1": {
+    "memory": "edited second\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": true
+  },
+  "closed-0": {
+    "memory": "edited first\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": false
+  },
+  "closed-1": {
+    "memory": "edited second\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": true
+  },
+  "reopened-0": {
+    "memory": "edited first\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": true
+  },
+  "reopened-1": {
+    "memory": "edited second\n",
+    "disk": "original\n",
+    "dirty": true,
+    "open": true
+  },
+  "save-all-0": {
+    "memory": "edited first\n",
+    "disk": "edited first\n",
+    "dirty": false,
+    "open": true
+  },
+  "save-all-1": {
+    "memory": "edited second\n",
+    "disk": "edited second\n",
+    "dirty": false,
+    "open": true
+  },
+  "deactivated-0": {
+    "memory": "deactivated first\n",
+    "disk": "deactivated first\n",
+    "dirty": false,
+    "open": true
+  },
+  "deactivated-1": {
+    "memory": "deactivated second\n",
+    "disk": "deactivated second\n",
+    "dirty": false,
+    "open": true
+  },
+  "disabled-0": {
+    "memory": "disabled first\n",
+    "disk": "deactivated first\n",
+    "dirty": true,
+    "open": true
+  },
+  "disabled-1": {
+    "memory": "disabled second\n",
+    "disk": "deactivated second\n",
+    "dirty": true,
+    "open": true
+  },
+  "explicit-disabled-0": {
+    "memory": "disabled first\n",
+    "disk": "disabled first\n",
+    "dirty": false,
+    "open": true
+  },
+  "explicit-disabled-1": {
+    "memory": "disabled second\n",
+    "disk": "disabled second\n",
+    "dirty": false,
+    "open": true
+  }
+}

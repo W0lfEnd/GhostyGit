@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="410" viewBox="0 0 1080 410" role="img" aria-labelledby="title description">
+<title id="title">GhostyGit 0.1.0 and Rebased 1.1.24 on Windows 11</title>
+<desc id="description">On a local repository with 100,000 commits, GhostyGit showed the log in 1.56 seconds and used 30.2 MiB of private RAM after opening. On the same checkout, Rebased 1.1.24 took 4.72 seconds and used 639.5 MiB.</desc>
+<rect width="1080" height="410" fill="#101b27" rx="18"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif">
+<text x="34" y="43" fill="#e6f0f8" font-size="25" font-weight="700" text-anchor="start">Private RAM</text>
+<text x="572" y="43" fill="#e6f0f8" font-size="25" font-weight="700" text-anchor="start">Time to first log rows</text>
+<rect x="539" y="24" width="1.0" height="310" rx="0" fill="#324357"/>
+<text x="34" y="86" fill="#b3c9d9" font-size="18" font-weight="600" text-anchor="start">24 commits</text>
+<text x="34" y="120" fill="#70ead7" font-size="17" font-weight="600" text-anchor="start">GhostyGit</text>
+<rect x="148" y="105" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="148" y="105" width="11.5" height="16" rx="4" fill="#70ead7"/>
+<text x="505" y="120" fill="#70ead7" font-size="17" font-weight="700" text-anchor="end">30.3 MiB</text>
+<text x="34" y="159" fill="#9aaec5" font-size="17" font-weight="600" text-anchor="start">Rebased</text>
+<rect x="148" y="144" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="148" y="144" width="232.5" height="16" rx="4" fill="#9aaec5"/>
+<text x="505" y="159" fill="#9aaec5" font-size="17" font-weight="700" text-anchor="end">609.3 MiB</text>
+<text x="34" y="225" fill="#b3c9d9" font-size="18" font-weight="600" text-anchor="start">100,000 commits</text>
+<text x="34" y="259" fill="#70ead7" font-size="17" font-weight="600" text-anchor="start">GhostyGit</text>
+<rect x="148" y="244" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="148" y="244" width="11.5" height="16" rx="4" fill="#70ead7"/>
+<text x="505" y="259" fill="#70ead7" font-size="17" font-weight="700" text-anchor="end">30.2 MiB</text>
+<text x="34" y="298" fill="#9aaec5" font-size="17" font-weight="600" text-anchor="start">Rebased</text>
+<rect x="148" y="283" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="148" y="283" width="244.0" height="16" rx="4" fill="#9aaec5"/>
+<text x="505" y="298" fill="#9aaec5" font-size="17" font-weight="700" text-anchor="end">639.5 MiB</text>
+<text x="572" y="86" fill="#b3c9d9" font-size="18" font-weight="600" text-anchor="start">24 commits</text>
+<text x="572" y="120" fill="#70ead7" font-size="17" font-weight="600" text-anchor="start">GhostyGit</text>
+<rect x="686" y="105" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="686" y="105" width="61.4" height="16" rx="4" fill="#70ead7"/>
+<text x="1043" y="120" fill="#70ead7" font-size="17" font-weight="700" text-anchor="end">1.19 s</text>
+<text x="572" y="159" fill="#9aaec5" font-size="17" font-weight="600" text-anchor="start">Rebased</text>
+<rect x="686" y="144" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="686" y="144" width="208.5" height="16" rx="4" fill="#9aaec5"/>
+<text x="1043" y="159" fill="#9aaec5" font-size="17" font-weight="700" text-anchor="end">4.04 s</text>
+<text x="572" y="225" fill="#b3c9d9" font-size="18" font-weight="600" text-anchor="start">100,000 commits</text>
+<text x="572" y="259" fill="#70ead7" font-size="17" font-weight="600" text-anchor="start">GhostyGit</text>
+<rect x="686" y="244" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="686" y="244" width="80.6" height="16" rx="4" fill="#70ead7"/>
+<text x="1043" y="259" fill="#70ead7" font-size="17" font-weight="700" text-anchor="end">1.56 s</text>
+<text x="572" y="298" fill="#9aaec5" font-size="17" font-weight="600" text-anchor="start">Rebased</text>
+<rect x="686" y="283" width="244.0" height="16" rx="4" fill="#223545"/>
+<rect x="686" y="283" width="244.0" height="16" rx="4" fill="#9aaec5"/>
+<text x="1043" y="298" fill="#9aaec5" font-size="17" font-weight="700" text-anchor="end">4.72 s</text>
+<rect x="34" y="350" width="1012.0" height="1" rx="0" fill="#324357"/>
+<text x="34" y="385" fill="#70ead7" font-size="16" font-weight="600" text-anchor="start">GhostyGit 0.1.0</text>
+<text x="204" y="385" fill="#9aaec5" font-size="16" font-weight="600" text-anchor="start">Rebased 1.1.24</text>
+<text x="1045" y="385" fill="#adbed0" font-size="15" font-weight="500" text-anchor="end">Windows 11   /   Median of three launches   /   Lower is better</text>
+</g>
+</svg>

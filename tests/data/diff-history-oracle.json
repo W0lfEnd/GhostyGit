@@ -1,0 +1,180 @@
+{
+  "left-apply-right-undo": {
+    "before": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 48,
+      "start": 0,
+      "end": 48
+    },
+    "after": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 46,
+      "start": 0,
+      "end": 46
+    },
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 2,
+      "start": 2,
+      "end": 2
+    },
+    "undo1": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 2,
+      "start": 2,
+      "end": 2
+    },
+    "redo-moved": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 2,
+      "start": 2,
+      "end": 2
+    },
+    "redo1": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 2,
+      "start": 2,
+      "end": 2
+    }
+  },
+  "mapped-position-0": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 26,
+      "start": 26,
+      "end": 26
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 26,
+      "start": 26,
+      "end": 26
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 26,
+      "start": 26,
+      "end": 26
+    }
+  },
+  "mapped-position-1": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 28,
+      "start": 28,
+      "end": 28
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 28,
+      "start": 28,
+      "end": 28
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 28,
+      "start": 28,
+      "end": 28
+    }
+  },
+  "mapped-position-2": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 30,
+      "start": 30,
+      "end": 30
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 30,
+      "start": 30,
+      "end": 30
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 30,
+      "start": 30,
+      "end": 30
+    }
+  },
+  "mapped-position-3": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 33,
+      "start": 33,
+      "end": 33
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 35,
+      "start": 35,
+      "end": 35
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 33,
+      "start": 33,
+      "end": 33
+    }
+  },
+  "mapped-position-4": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 46,
+      "start": 46,
+      "end": 46
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 48,
+      "start": 48,
+      "end": 48
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 46,
+      "start": 46,
+      "end": 46
+    }
+  },
+  "mapped-position-5": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 46,
+      "start": 0,
+      "end": 46
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 48,
+      "start": 0,
+      "end": 48
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 46,
+      "start": 0,
+      "end": 46
+    }
+  },
+  "mapped-position-6": {
+    "moved": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 29,
+      "start": 27,
+      "end": 29
+    },
+    "undo": {
+      "text": "Reference scroll line 001\nmemory β\ncommon tail\n",
+      "caret": 29,
+      "start": 29,
+      "end": 29
+    },
+    "redo": {
+      "text": "Reference scroll line 001\ndisk α\ncommon tail\n",
+      "caret": 29,
+      "start": 29,
+      "end": 29
+    }
+  }
+}

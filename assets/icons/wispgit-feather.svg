@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">WispGit — Feather</title>
+  <path d="M15 49C15 37 22 24 32 16C40 10 49 8 56 8C55 18 52 27 45 34L35 35L39 39C32 46 23 49 15 49Z" fill="#D1F28F" stroke="#19382C" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M8 56L44 20M22 42L20 36M31 33L29 26M35 29H43" fill="none" stroke="#19382C" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="20" r="3.5" fill="#19382C"/>
+  <circle cx="8" cy="56" r="3.4" fill="#D1F28F" stroke="#19382C" stroke-width="2"/>
+</svg>

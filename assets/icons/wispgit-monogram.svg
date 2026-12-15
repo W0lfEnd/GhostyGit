@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">WispGit — Monogram</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#E9E5FF" stroke="#B9AFE9"/>
+  <path d="M32 30V17" fill="none" stroke="#7855DB" stroke-width="4.5"/>
+  <path d="M14 23L23 46L32 30L41 46L50 23" fill="none" stroke="#29204C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="17" r="5" fill="#7855DB"/>
+  <g fill="#E9E5FF" stroke="#29204C" stroke-width="3">
+    <circle cx="14" cy="23" r="3.8"/>
+    <circle cx="50" cy="23" r="3.8"/>
+  </g>
+</svg>

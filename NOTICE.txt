@@ -1,0 +1,10 @@
+This software includes code from IntelliJ IDEA
+Copyright (C) JetBrains s.r.o.
+https://www.jetbrains.com/idea/
+
+GhostyGit is an independent Rust reimplementation of Rebased by DetachHead.
+It includes UI assets and adaptations of IntelliJ Platform algorithms from
+https://github.com/DetachHead/rebased/tree/9f02ffbcfe22f35741991d51f9789eddd9a007ff
+Copyright 2000-2026 JetBrains s.r.o. and contributors.
+Changes include Rust implementations for GPUI, modified diff icons, and
+a new application identity. See THIRD_PARTY_NOTICES.md and assets/licenses.
